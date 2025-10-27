@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Grace Boi — Virtual Assistant Portfolio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero" role="banner">
+  <div class="hero-overlay"></div>
+  <div class="hero-inner">
+    <h1 class="hero-name">Grace Boi</h1>
+    <p class="hero-tag">Helping businesses stay organized, connected, and stress-free through expert virtual and administrative support.</p>
+    <div class="hero-ctas">
+      <a class="btn btn-primary" href="#contact">Hire Me</a>
+      <a class="btn btn-ghost" href="Grace_Boi_Resume.pdf" download>Download Resume</a>
+    </div>
+  </div>
+</header>
+
+<main>
+<section id="about" class="container about">
+  <h2>About Me</h2>
+  <p>I am a detail-oriented Virtual Assistant with experience supporting executives, managing calendars, optimizing inboxes, and coordinating payroll processes. I focus on reliability, clear communication, and measurable results.</p>
+</section>
+
+<section id="why" class="container why">
+  <h2>Why You Should Hire Me</h2>
+  <p>I combine warmth and professionalism with proven operational skills — from inbox management and calendar coordination to CRM workflows and payroll tracking. I help leaders reclaim time and reduce operational friction so they can focus on growth.</p>
+</section>
+
+<section id="skills" class="container skills">
+  <h2>Skills & Tools</h2>
+  <div class="skill-grid">
+    <div class="skill-card"><h3>Administrative</h3><ul><li>Email & Inbox management</li><li>Calendar coordination</li><li>Travel & Itinerary planning</li><li>Document creation</li></ul></div>
+    <div class="skill-card"><h3>Project & Data</h3><ul><li>ClickUp, Trello</li><li>Data entry & CRM</li><li>Payroll tracking</li><li>Report generation</li></ul></div>
+    <div class="skill-card"><h3>Technical</h3><ul><li>Microsoft Office & Google Workspace</li><li>Slack, Zoom</li><li>Canva</li><li>Content writing</li></ul></div>
+  </div>
+</section>
+
+<section id="portfolio" class="container portfolio">
+  <h2>Portfolio Highlights</h2>
+  <p class="lead">Case studies & sample work showing measurable impact.</p>
+  <div class="projects-grid">
+    <article class="project-card"><img src="images/project-clickup.png" alt="ClickUp"><h3>ClickUp Workspace Setup</h3><p>Set up task structures and automations to improve visibility and delivery.</p></article>
+    <article class="project-card"><img src="images/project-email.png" alt="Email"><h3>Email Optimization</h3><p>Implemented filters, templates & routing to reach Inbox Zero and reduce response times.</p></article>
+    <article class="project-card"><img src="images/project-calendar.png" alt="Calendar"><h3>Calendar Coordination</h3><p>Managed multi-timezone calendars and travel logistics with zero double bookings.</p></article>
+    <article class="project-card"><img src="images/project-social.png" alt="Social"><h3>Social Media Campaign</h3><p>Created content calendars and visuals that increased engagement and leads.</p></article>
+    <article class="project-card"><img src="images/project-document.png" alt="Document"><h3>Payroll Tracker</h3><p>Designed a payroll tracker for contractors with totals and validation checks.</p></article>
+  </div>
+</section>
+
+<section class="container testimonials">
+  <h2>Testimonials</h2>
+  <div class="carousel" aria-live="polite">
+    <div class="slide active"><q>Grace has been a game-changer for my business — she handles the details so I can focus on growth.</q><p class="cite">— Coaching Client</p></div>
+    <div class="slide"><q>Highly reliable, organized, and proactive. She made my workflow seamless.</q><p class="cite">— Business Consultant</p></div>
+    <div class="slide"><q>Professional, adaptable, and skilled in managing multiple projects with ease.</q><p class="cite">— Startup Founder</p></div>
+    <div class="carousel-dots"></div>
+  </div>
+</section>
+
+<section id="contact" class="container contact">
+  <h2>Contact</h2>
+  <p>Let’s connect — Email: <a href="mailto:graceboiisioma86@gmail.com">graceboiisioma86@gmail.com</a> • LinkedIn: <a href="https://www.linkedin.com/in/grace-boi-a672751a9" target="_blank">Grace on LinkedIn</a></p>
+</section>
+</main>
+
+<footer class="site-footer"><p>© 2025 Grace Boi • Virtual Assistant</p></footer>
+
+<script>
+(function(){const slides=document.querySelectorAll('.carousel .slide');const dotsContainer=document.querySelector('.carousel-dots');let idx=0;slides.forEach((s,i)=>{const d=document.createElement('button');d.className='dot'+(i===0?' active':'');d.setAttribute('data-i',i);dotsContainer.appendChild(d);d.addEventListener('click',()=>{goTo(i);});});function goTo(i){slides[idx].classList.remove('active');dotsContainer.children[idx].classList.remove('active');idx=i;slides[idx].classList.add('active');dotsContainer.children[idx].classList.add('active');}function next(){goTo((idx+1)%slides.length);}setInterval(next,4500);})();
+</script>
+</body>
+</html>
